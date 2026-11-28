@@ -1,6 +1,6 @@
 # Telecom Customer Churn Prediction and Retention Strategy
 
-### GCI World 2026 Winter Final Assignment
+### GCI World 2026 Final Assignment
 **Matsuo-Iwasawa Laboratory, The University of Tokyo**
 
 ---
